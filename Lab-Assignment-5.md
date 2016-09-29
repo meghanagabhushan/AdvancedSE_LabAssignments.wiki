@@ -19,3 +19,31 @@ Here is the screenshot-
 <br>
 
 <b>4.Write at least 3 unit test cases related to your application.</b>
+<table>
+<th>
+<td>SL NO</td>
+<td>Test Case</td>
+<td>Description</td>
+<td>Result</td>
+</th>
+<tbody>
+<tr>
+<td>1</td>
+<td>Login test</td>
+<td>Check if the login is working </td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Registration test</td>
+<td>Check if the register is working </td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>3</td>
+<td>App test</td>
+<td>On successful login,is the app loading videos  </td>
+<td>Pass</td>
+</tr>
+</tbody>
+</table>
