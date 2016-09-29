@@ -21,7 +21,6 @@ Here is the screenshot-
 <b>4.Write at least 3 unit test cases related to your application.</b>
 <table>
 <th>
-<td>SL NO</td>
 <td>Test Case</td>
 <td>Description</td>
 <td>Result</td>
