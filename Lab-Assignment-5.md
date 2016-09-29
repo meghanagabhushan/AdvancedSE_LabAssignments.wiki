@@ -41,7 +41,7 @@ Here is the screenshot-
 <tr>
 <td>3</td>
 <td>App test</td>
-<td>On successful login,is the app loading videos  </td>
+<td>On successful login,is the app loading videolinks</td>
 <td>Pass</td>
 </tr>
 </tbody>
