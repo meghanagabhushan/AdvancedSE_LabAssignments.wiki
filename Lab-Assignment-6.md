@@ -15,7 +15,7 @@ the image from Signup form) at current location.</i></b></h3>
 
 <h3><b>Here are the screen shots for uploading image from the gallery</b></h3><br>
 On click of the "Upload from gallery" button, we are redirected to the gallery and we can select the picture we want to upload. The picture now gets populated on the sign up page<br>
-<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/gallery_upload_1.jpg">
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/gallery_upload_1.jpg" style="height:50px;width:50px;">
 <br>
 <img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/gallery_upload_2.jpg">
 <br>
@@ -23,15 +23,15 @@ On click of the "Upload from gallery" button, we are redirected to the gallery a
 
 <h3><b>Here are the screen shots for capturing image using the camera</b></h3><br>
 On click of the "click picture" button, we are redirected to the camera where we can take a picture. The picture taken now gets populated in the signup page<br>
-<img src="image_capture_1.jpg"><br>
-<img src="image_capture_2.jpg"><br>
-<img src="image_capture_3.jpg"><br>
-<img src="image_capture_4.jpg">
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/image_capture_1.jpg"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/image_capture_2.jpg"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/image_capture_3.jpg"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/image_capture_4.jpg">
 <br>
 <br>
 
 <h3><b>Here are the screenshots for the home page</h3></b><br>
 After entering the required credentials for the sign up page, the click on "Sign up" button redirects to the google map page.<br>
-<img src="signup_home.jpg"><br>
-<img src="google_maps_page.jpg">
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/signup_home.jpg"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/google_maps_page.jpg">
 
