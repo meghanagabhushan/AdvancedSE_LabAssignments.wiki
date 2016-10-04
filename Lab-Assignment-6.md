@@ -9,7 +9,7 @@ the image from Signup form) at current location.</i></b></h3>
 <br>
 
 <h3><b>Here is the screen shot of the signup page</b></h3><br>
-<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/signup_page.jpg" width="300" height="400" align="center">
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-6/documentation/signup_page.jpg" width="300" height="500" align="middle">
 <br>
 <br>
 
