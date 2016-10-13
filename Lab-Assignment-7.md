@@ -21,9 +21,14 @@ Here is the screen shot of the four square API Page<br>
 <h2><b>3. Use Yslow to analyse the performance of all your htmls</h2></b><br>
 Here are the screen shots of the yslow analysis on webpages:<br>
 <h3>Login Page</h3><br>
-<img src="" width="300" height="500" align="middle"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/LoginAnalysis.png" width="300" height="500" align="middle"><br>
 <h3>Register Page</h3><br>
-<img src="" width="300" height="500" align="middle"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/signupAnalysis.png" width="300" height="500" align="middle"><br>
 <h3>Home Page</h3><br>
-<img src="" width="300" height="500" align="middle">
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/HomePageAnalysis.png" width="300" height="500" align="middle"><br>
+<h3>Join Classes Page</h3><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/JoinClassesAnalysis.png" width="300" height="500" align="middle"><br>
+<h3>Top videos Page</h3><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/topVideosAnalysis.png" width="300" height="500" align="middle"><br>
+
 
