@@ -29,6 +29,6 @@ Here are the screen shots of the yslow analysis on webpages:<br>
 <h3>Join Classes Page</h3><br>
 <img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/JoinClassesAnalysis.png" width="300" height="500" align="middle"><br>
 <h3>Top videos Page</h3><br>
-<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/topVideosAnalysis.png" width="300" height="500" align="middle"><br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-7/Documentation/topVideosAnalysis.png" <br>
 
 
