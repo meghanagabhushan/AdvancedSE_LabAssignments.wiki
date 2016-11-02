@@ -18,6 +18,13 @@ In the application, I am deleting a row.<br>
 <img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-10/Documentation/delete.png"><br><br><br>
 The row gets deleted in the database as well.<br>
 <img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-10/Documentation/delete_mlab.png"><br><br><br><br>
+Application is deploed into Amazon instance.<br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-10/Documentation/aws-1.png"><br><br>
+The URL was generated.<br>
+<img src="https://github.com/meghanagabhushan/AdvancedSE_LabAssignments/blob/master/LabAssignment-10/Documentation/aws-2.png"><br><br><br>
+The URL generated is :<br>
+ <b>lab10.gcacu59s3h.us-west-2.elasticbeanstalk.com </b>
+
 
 
 
